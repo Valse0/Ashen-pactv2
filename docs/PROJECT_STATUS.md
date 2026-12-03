@@ -22,9 +22,9 @@ _Last verified: 2026-12-03_
 
 ## Git handoff / next action
 - Local branch: `main`.
-- Latest local commit: `4f64177` (`Build playable Ashen Pact card duel`).
+- Game implementation commit: `4f64177` (`Build playable Ashen Pact card duel`). The Codex handoff files were added in a later local commit; use `git log -2 --oneline` to see the current HEAD.
 - `origin` points to `https://github.com/Valse0/Ashen-pactv2.git`.
-- The last `git push origin main` was rejected with HTTP 403 (`Permission to Valse0/Ashen-pactv2.git denied to Valse0`). The commit exists locally but that push did not update GitHub.
+- The last `git push origin main` was rejected with HTTP 403 (`Permission to Valse0/Ashen-pactv2.git denied to Valse0`). The local implementation and handoff commits have not been confirmed on GitHub.
 - After authenticating, check `gh auth status` and confirm the selected account has write access; then run `git push origin main`. If Git still returns 403, the account needs repository write permission or a writable fork/remote.
 
 ## Next useful work
