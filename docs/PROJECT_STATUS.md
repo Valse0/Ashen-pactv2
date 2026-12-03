@@ -22,13 +22,12 @@ _Last verified: 2026-12-03_
 
 ## Git handoff / next action
 - Local branch: `main`.
-- Game implementation commit: `4f64177` (`Build playable Ashen Pact card duel`). The Codex handoff files were added in a later local commit; use `git log -2 --oneline` to see the current HEAD.
+- `main` is synchronized with `origin/main`; latest shared commit is `e97c79a` (`Clarify local Git handoff status`).
+- Game implementation commit: `4f64177` (`Build playable Ashen Pact card duel`). The Codex handoff files were added in later commits.
 - `origin` points to `https://github.com/Valse0/Ashen-pactv2.git`.
-- The last `git push origin main` was rejected with HTTP 403 (`Permission to Valse0/Ashen-pactv2.git denied to Valse0`). The local implementation and handoff commits have not been confirmed on GitHub.
-- After authenticating, check `gh auth status` and confirm the selected account has write access; then run `git push origin main`. If Git still returns 403, the account needs repository write permission or a writable fork/remote.
+- The previous GitHub 403 is resolved; the local branch and `origin/main` point to the same commit.
 
 ## Next useful work
-1. Push the local game commit after resolving GitHub write access.
-2. Run the app and do a real mobile-sized browser smoke test of menu → deck → match → AI turn → result.
-3. Add/verify any remaining card interactions found during that smoke test; keep engine tests alongside rule changes.
-4. Add audio playback only when suitable sound/music assets are available; current settings only store preferences.
+1. Run the app and do a real mobile-sized browser smoke test of menu → deck → match → AI turn → result.
+2. Add/verify any remaining card interactions found during that smoke test; keep engine tests alongside rule changes.
+3. Add audio playback only when suitable sound/music assets are available; current settings only store preferences.
