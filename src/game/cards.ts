@@ -1,4 +1,7 @@
 import type {CardDefinition} from './types';
+import sourceCardPool from './card-pools.json';
+import type {SourceCardRecord} from './types';
+export const sourceCards=sourceCardPool as SourceCardRecord[];
 export const cards:CardDefinition[]=[
 {id:'ashling',type:'monster',cost:180,atk:280,def:220,nameKey:'card_ashling_name',descriptionKey:'card_ashling_desc',art:'ashling',faction:'Közdoğan',tags:['ember','fusionMaterial']},
 {id:'cinder_wolf',type:'monster',cost:260,atk:390,def:260,nameKey:'card_cinder_wolf_name',descriptionKey:'card_cinder_wolf_desc',art:'wolf',faction:'Közdoğan',tags:['ember','beast','fusionMaterial']},
@@ -19,7 +22,27 @@ export const cards:CardDefinition[]=[
 {id:'red_mend',type:'spell',cost:210,nameKey:'card_red_mend_name',descriptionKey:'card_red_mend_desc',art:'heal_spell',faction:'Kan Yemini',effect:{kind:'heal',amount:300,target:'self'},tags:['vow']},
 {id:'snare_of_rime',type:'trap',cost:180,nameKey:'card_snare_name',descriptionKey:'card_snare_desc',art:'trap_rime',faction:'Ayaz Muhafızı',trigger:'onEnemyAttack',effect:{kind:'freeze',target:'enemyMonster',duration:2},tags:['frost']},
 {id:'ember_reliquary',type:'relic',cost:280,nameKey:'card_reliquary_name',descriptionKey:'card_reliquary_desc',art:'relic_ember',faction:'Közdoğan',effect:{kind:'buff',amount:100,target:'friendlyMonster'},tags:['ember']},
-{id:'oathstone',type:'relic',cost:240,nameKey:'card_oathstone_name',descriptionKey:'card_oathstone_desc',art:'relic_oath',faction:'Kan Yemini',effect:{kind:'heal',amount:80,target:'self'},tags:['vow','turnHeal']}
+{id:'oathstone',type:'relic',cost:240,nameKey:'card_oathstone_name',descriptionKey:'card_oathstone_desc',art:'relic_oath',faction:'Kan Yemini',effect:{kind:'heal',amount:80,target:'self'},tags:['vow','turnHeal']},
+{id:'cinder_scout',type:'monster',cost:160,atk:270,def:190,nameKey:'card_cinder_scout_name',descriptionKey:'card_cinder_scout_desc',art:'archer',faction:'Közdoğan'},
+{id:'mire_stalker',type:'monster',cost:210,atk:330,def:210,nameKey:'card_mire_stalker_name',descriptionKey:'card_mire_stalker_desc',art:'wolf',faction:'Bataklık Ocağı'},
+{id:'rime_fox',type:'monster',cost:180,atk:230,def:300,nameKey:'card_rime_fox_name',descriptionKey:'card_rime_fox_desc',art:'warden',faction:'Ayaz Muhafızı'},
+{id:'crypt_sentinel',type:'monster',cost:280,atk:360,def:450,nameKey:'card_crypt_sentinel_name',descriptionKey:'card_crypt_sentinel_desc',art:'sentinel',faction:'Oyuk Lejyon'},
+{id:'oathbound_guard',type:'monster',cost:310,atk:390,def:480,nameKey:'card_oathbound_guard_name',descriptionKey:'card_oathbound_guard_desc',art:'bailiff',faction:'Kan Yemini'},
+{id:'ember_lancer',type:'monster',cost:350,atk:530,def:290,nameKey:'card_ember_lancer_name',descriptionKey:'card_ember_lancer_desc',art:'cantor',faction:'Közdoğan'},
+{id:'hollow_scribe',type:'monster',cost:250,atk:290,def:390,nameKey:'card_hollow_scribe_name',descriptionKey:'card_hollow_scribe_desc',art:'phantom',faction:'Oyuk Lejyon'},
+{id:'ash_colossus',type:'monster',cost:490,atk:640,def:560,nameKey:'card_ash_colossus_name',descriptionKey:'card_ash_colossus_desc',art:'chimera',faction:'Kül Tarikatı'},
+{id:'moonlit_harrier',type:'monster',cost:380,atk:510,def:330,nameKey:'card_moonlit_harrier_name',descriptionKey:'card_moonlit_harrier_desc',art:'archer',faction:'Ayaz Muhafızı'},
+{id:'graveyard_monk',type:'monster',cost:320,atk:370,def:450,nameKey:'card_graveyard_monk_name',descriptionKey:'card_graveyard_monk_desc',art:'cantor',faction:'Oyuk Lejyon'},
+{id:'thornback_beast',type:'monster',cost:400,atk:450,def:550,nameKey:'card_thornback_beast_name',descriptionKey:'card_thornback_beast_desc',art:'wolf',faction:'Diken Yurdu'},
+{id:'dawn_revenant',type:'monster',cost:520,atk:620,def:520,nameKey:'card_dawn_revenant_name',descriptionKey:'card_dawn_revenant_desc',art:'phantom',faction:'Şafak Yemini'},
+{id:'cinder_spark',type:'spell',cost:170,nameKey:'card_cinder_spark_name',descriptionKey:'card_cinder_spark_desc',art:'ember_spell',faction:'Közdoğan',effect:{kind:'damage',amount:250,target:'opponent'},tags:['ember']},
+{id:'ashen_mend',type:'spell',cost:200,nameKey:'card_ashen_mend_name',descriptionKey:'card_ashen_mend_desc',art:'heal_spell',faction:'Kan Yemini',effect:{kind:'heal',amount:260,target:'self'},tags:['vow']},
+{id:'whispered_insight',type:'spell',cost:230,nameKey:'card_whispered_insight_name',descriptionKey:'card_whispered_insight_desc',art:'soul_spell',faction:'Oyuk Lejyon',effect:{kind:'draw',amount:1,target:'self'},tags:['undead']},
+{id:'glacial_mark',type:'spell',cost:220,nameKey:'card_glacial_mark_name',descriptionKey:'card_glacial_mark_desc',art:'frost_spell',faction:'Ayaz Muhafızı',effect:{kind:'freeze',target:'enemyMonster',duration:1},tags:['frost']},
+{id:'rime_ambush',type:'trap',cost:220,nameKey:'card_rime_ambush_name',descriptionKey:'card_rime_ambush_desc',art:'trap_rime',faction:'Ayaz Muhafızı',trigger:'onEnemyAttack',effect:{kind:'freeze',target:'enemyMonster',duration:2},tags:['frost']},
+{id:'shard_snare',type:'trap',cost:210,nameKey:'card_shard_snare_name',descriptionKey:'card_shard_snare_desc',art:'trap_rime',faction:'Ayaz Muhafızı',trigger:'onEnemyAttack',effect:{kind:'freeze',target:'enemyMonster',duration:1},tags:['frost']},
+{id:'ember_charm',type:'relic',cost:260,nameKey:'card_ember_charm_name',descriptionKey:'card_ember_charm_desc',art:'relic_ember',faction:'Közdoğan',effect:{kind:'buff',amount:80,target:'friendlyMonster'},tags:['ember']},
+{id:'vowstone_fragment',type:'relic',cost:220,nameKey:'card_vowstone_fragment_name',descriptionKey:'card_vowstone_fragment_desc',art:'relic_oath',faction:'Kan Yemini',effect:{kind:'heal',amount:60,target:'self'},tags:['vow','turnHeal']}
 ];
 export const CARD_BY_ID=Object.fromEntries(cards.map(c=>[c.id,c]));
 export const STARTER_DECK=['ashling','ashling','cinder_wolf','cinder_wolf','frost_warden','frost_warden','hollow_archer','hollow_archer','grave_bailiff','blood_cantor','reliquary_sentinel','dusk_chimera','ritual_phantom','ember_bolt','winter_bind','soul_harvest','red_mend','snare_of_rime','pact_of_embers','hollow_rite'];
