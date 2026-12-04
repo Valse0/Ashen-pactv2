@@ -1,0 +1,844 @@
+{
+  "AP-CG-001": {
+    "descriptionTr": "Tur başına bir kez 150 AP öde: Kontrolündeki başka bir Antik Mısır yaratığı bu turun sonuna kadar 240 ATK kazanır. Bu kart sahadan mezarlığa gönderilirse mezarlığından bir Antik Mısır Büyüsü eline alabilirsin.",
+    "tags": [
+      "Ancient Egyptian",
+      "Royal Undead"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-002": {
+    "descriptionTr": "Savunma Pozisyonundayken, rakip yaratıklarından biri başka bir yaratığına saldırdığında saldırıyı bu karta yönlendirebilirsin. Bu savaştan sağ çıkarsa 100 AP kazanırsın.",
+    "tags": [
+      "Greek Mythology",
+      "Beast",
+      "Labyrinth"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-005": {
+    "descriptionTr": "Tur başına bir kez 100 AP öde: Rakibin açık bir yaratığı bu turun sonuna kadar 150 ATK kaybeder. O yaratık bu tur yok edilirse kontrolündeki oyuncu 90 ek hasar alır.",
+    "tags": [
+      "Gothic",
+      "Undead",
+      "Cursed Relics"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-006": {
+    "descriptionTr": "Savunma Pozisyonundayken, diğer yaratıkların rakibin hedef alan kart efektleri tarafından seçilemez. Bu koruma saldırıları engellemez.",
+    "tags": [
+      "Ancient Beasts",
+      "Earth",
+      "Guardian"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-009": {
+    "descriptionTr": "Açık hale getirildiğinde rakibin açık bir yaratığını seç. Seçilen yaratık, kontrolündeki oyuncunun bir sonraki turunun sonuna kadar savaş pozisyonunu değiştiremez.",
+    "tags": [
+      "Fae",
+      "Spirit",
+      "Dream"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-017": {
+    "descriptionTr": "Tur başına bir kez 100 AP öde: Çağırma bedeli 250 AP veya daha az olan bir yaratığını mezarlıktan destenin en altına koy.",
+    "tags": [
+      "Undead",
+      "Merchant",
+      "Graveyard"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-018": {
+    "descriptionTr": "Tur başına bir kez 200 AP öde: Rakibin açık bir yaratığı bu turun sonuna kadar 180 ATK kaybeder. Füzyon ile çağrıldıysa bu tur bir ek saldırı için 250 AP ödeyebilir.",
+    "tags": [
+      "Celestial Beasts",
+      "Greek Mythology",
+      "Fusion",
+      "fusionResult"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-020": {
+    "descriptionTr": "Tur başına bir kez, rakip yaratık pozisyon değiştirdiğinde 75 AP ödeyerek onun kontrolündeki oyuncunun bir sonraki Savaş Aşamasında saldırmasını engelleyebilirsin. Bakım aşamasında 50 AP ödenmezse bu kart mezarlığa gönderilir.",
+    "tags": [
+      "Greek Mythology",
+      "Labyrinth",
+      "Illusion"
+    ],
+    "continuous": true,
+    "equipment": false
+  },
+  "AP-CG-022": {
+    "descriptionTr": "Mezarlığından ATK değeri 600 veya daha düşük bir yaratığı eline al. Bu tur o yaratığı Normal Çağıramazsın.",
+    "tags": [
+      "Verdant Order",
+      "Nature",
+      "Recovery"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-030": {
+    "descriptionTr": "Bir yaratığın kart efektiyle yok edilmesini engelle. O yaratık bir sonraki turunda saldıramaz.",
+    "tags": [
+      "Ancient Egyptian",
+      "Relic",
+      "Protection"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-035": {
+    "descriptionTr": "Bu kartı elinden mezarlığa gönder: 150 AP kazan. Tur başına yalnızca bir Acil AP Hücresi etkinleştirilebilir.",
+    "tags": [
+      "Relic-Tech",
+      "Alchemy"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-040": {
+    "descriptionTr": "Düello başına bir kez mezarlığından bir Büyü veya Tuzak kartınını eline al. Bu tur aynı adlı kartı etkinleştiremezsin.",
+    "tags": [
+      "Archive",
+      "Ancient Relics",
+      "Strategy"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-041": {
+    "descriptionTr": "Kuşanmış yaratık +150 ATK ve +240 DEF kazanır. Savaşta bir yaratığı yok ettiğinde 100 AP ödeyerek 120 Can kazanabilirsin. Bu yadigâr sahadan ayrılırsa kuşanmış yaratığı yok etmeyi seçebilirsin; seçmezsen kuşanma sona erer.",
+    "tags": [
+      "Undead",
+      "Royal Relics",
+      "Sea"
+    ],
+    "continuous": false,
+    "equipment": true
+  },
+  "AP-CG-043": {
+    "descriptionTr": "Açık kaldığı sürece tur başına bir kez 75 AP öde: Kontrolündeki açık Ejderha veya Kordoğan yaratığı bu turun sonuna kadar 150 ATK kazanır. Bakım aşamasında 50 AP ödemezsen bu kart mezarlığa gönderilir.",
+    "tags": [
+      "Alchemy",
+      "Dragon",
+      "Emberkin"
+    ],
+    "continuous": true,
+    "equipment": false
+  },
+  "AP-CG-044": {
+    "descriptionTr": "Destenin üstündeki 4 kartı aç. Aralarından bir Büyü veya Yadigâr kartını eline al; kalanları destenin en altına koy. Çözümden sonra bu kart mezarlığa gönderilir.",
+    "tags": [
+      "Explorer Guild",
+      "Archive",
+      "Ancient Relics"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-047": {
+    "descriptionTr": "Sahadaki açık bir yaratığı seç. Tur sonuna kadar o yaratığın kontrolündeki oyuncu her AP harcadığında, harcanan her 75 AP için 900 Can kaybeder. Çözümden sonra bu kart mezarlığa gönderilir.",
+    "tags": [
+      "Ancient Egyptian",
+      "Judgment",
+      "Royal Relics"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "AP-CG-050": {
+    "descriptionTr": "Ek olarak 125 AP öde: Rakibin etkinleştirdiği Sürekli Büyü, Tuzak veya Yadigârın etkisini tur sonuna kadar iptal et. Çözümden sonra bu kart mezarlığa gönderilir.",
+    "tags": [
+      "Void",
+      "Ancient Relics",
+      "Seals"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-005": {
+    "descriptionTr": "1. Senin Can'n 1500 veya altındaysa bu kart +400 ATK kazanır. 2. Bakım (100 AP). Ödenmezse mezarlığa gider. 3. Bu kart savaşta bir yaratığı yok ettiğinde rakip ayrıca 500 etki hasarı alır.",
+    "tags": [
+      "Ashen Pact",
+      "Demons",
+      "tribute"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-010": {
+    "descriptionTr": "Bu kart savaşta yok edilip mezarlığa gönderildiğinde, o turun Tur Sonu'inde 150 AP öde: Bu kartı Savunma Pozisyonu'da Özel Çağır et. Bu şekilde çağrılmışsa sahadan ayrıldığında oyundan çıkarılır (sürgün). (Tur başına 1 kez; her kopya yalnızca bir kez geri döner.)",
+    "tags": [
+      "Sunken Sun",
+      "Undead"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-015": {
+    "descriptionTr": "- Aktivasyon zamanı: Elden aktive edilebilir; bir Sunken Sun yaratığın savaşta yok edileceği anda. - Hedef: Savaştaki Sunken Sun yaratığı. - Etki: O yaratığın yok edilmesini ve ondan kaynaklanan savaş hasarını iptal et. - Süre: Anlık. - Sonrası: sürgün (oyundan çıkar). Alan işgal etmez.",
+    "tags": [
+      "Sunken Sun",
+      "Sacred Order"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-016": {
+    "descriptionTr": "Bu kart bir savaşa girdiğinde (saldırırken veya saldırıya uğrarken), hasar hesabından önce karşıdaki yaratığa 1 Ayaz İşareti koy. (AP maliyeti 0.)",
+    "tags": [
+      "Frostbound",
+      "Beasts"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-017": {
+    "descriptionTr": "Bu kart Savunma Pozisyonu'dayken saldırıya uğradığında, hasar hesabından önce saldıran yaratığa 2 Ayaz İşareti koy.",
+    "tags": [
+      "Frostbound",
+      "Beasts"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-018": {
+    "descriptionTr": "Bu kart Tribute Summon edildiğinde 100 AP öde: Rakibin tüm yaratıklarına 1 Ayaz İşareti koy.",
+    "tags": [
+      "Frostbound",
+      "tribute"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-019": {
+    "descriptionTr": "1. Bakım (100 AP). Ödenmezse mezarlığa gider. 2. Üzerinde Ayaz İşareti bulunan rakip yaratıklar saldıramaz. 3. Tur başına 1 kez, 200 AP öde: Rakibin 1 yaratığına 1 Ayaz İşareti koy.",
+    "tags": [
+      "Frostbound",
+      "Royal",
+      "tribute"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-020": {
+    "descriptionTr": "- Aktivasyon zamanı: Saldırı bildirimi. - Hedef: Saldıran yaratık. - Etki: Hedefe 2 Ayaz İşareti koy ve saldırıyı iptal et (yaratık yine de bu tur saldırmış sayılır). - Süre: Anlık (işaretler kalıcı). - Sonrası: mezarlık.",
+    "tags": [
+      "Frostbound"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-022": {
+    "descriptionTr": "Takılı yaratık +300 ATK kazanır. Takılı yaratık bir savaşa girdiğinde, hasar hesabından sonra karşıdaki yaratık hayattaysa ona 1 Ayaz İşareti koy. Takılı yaratık sahadan ayrılırsa bu Yadigâr mezarlığa gider. (1 Büyü Tuzak Yadigâr Zone işgal eder.)",
+    "tags": [
+      "Frostbound"
+    ],
+    "continuous": false,
+    "equipment": true
+  },
+  "CL-024": {
+    "descriptionTr": "Tur başına 1 kez, 50 AP öde: Kendi sahandaki 1 yaratığın pozisyonunu değiştir (Savaş Aşaması'te, saldırı yaptıktan sonra da olur). Bu efekt face-down yaratığı face-up yapmaz.",
+    "tags": [
+      "Verdant Court",
+      "Nature"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-027": {
+    "descriptionTr": "- Aktivasyon zamanı: Saldırı bildirimi. - Hedef: Saldıran yaratık. - Etki: Saldırıyı iptal et ve saldıran yaratığı Savunma Pozisyonuna çevir. - Süre: Anlık. - Sonrası: mezarlık.",
+    "tags": [
+      "Verdant Court",
+      "Nature"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-030": {
+    "descriptionTr": "Ana Aşama'te, tur başına 1 kez (AP maliyeti 0): Bu yaratığa takılı 1 Ekipman Yadigâr'i mezarlığa gönder; 250 AP kazan (AP üst sınırı aşılamaz).",
+    "tags": [
+      "Cogwork Reliquary",
+      "Alchemy"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-037": {
+    "descriptionTr": "1. Bakım (50 AP). 2. Bu kart sahadayken hiçbir oyuncu kart efektleriyle mezarlıktan kart çağıramaz, elinize alamaz veya mezarlık'daki bir kartı hedef alamaz. (Kartlar normal şekilde mezarlığa gitmeye devam eder.) 3. Bu kart savaşta bir yaratığı yok ettiğinde, o yaratık mezarlık yerine sürgün edilir.",
+    "tags": [
+      "Hollow Choir",
+      "Void",
+      "tribute"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-038": {
+    "descriptionTr": "- Aktivasyon zamanı: Rakibin aktivasyonuna karşılık olarak. - Hedef: Aktive edilen kart. - Etki: Aktivasyonu iptal et ve o kartı mezarlığa gönder. Rakip ödediği AP'yi geri alamaz. - Süre: Anlık. - Sonrası: mezarlık.",
+    "tags": [
+      "Hollow Choir",
+      "Shadow"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-039": {
+    "descriptionTr": "- Aktivasyon zamanı: Ana Aşama 1; yalnızca sahanda Hollow Choir yaratığı varken. - Hedef: Rakibin AP rezervi. - Etki: Rakibin AP rezervi seninkinden fazlaysa rakip 400 AP kaybeder; değilse 200 AP kaybeder. - Süre: Anlık. - Sonrası: mezarlık.",
+    "tags": [
+      "Hollow Choir",
+      "Shadow"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-044": {
+    "descriptionTr": "- Aktivasyon zamanı: Doğrudan saldırı bildirimi. - Hedef: Saldıran yaratık. - Etki: Saldırıyı iptal et, saldıran yaratığı Savunma Pozisyonuna çevir ve onun ATK'sının yarısı kadar Can kazan (50'ye yuvarla). - Süre: Anlık. - Sonrası: mezarlık.",
+    "tags": [
+      "Aurelian Order"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "CL-045": {
+    "descriptionTr": "Takılı yaratık +200 ATK ve +200 DEF kazanır, rakibin efektleriyle hedef alınamaz ve her Tur Sonu'inde sana 100 Can kazandırır. Takılı yaratık sahadan ayrılırsa bu Yadigâr mezarlık yerine eline döner. (1 Büyü Tuzak Yadigâr Zone işgal eder.)",
+    "tags": [
+      "Aurelian Order",
+      "Angels"
+    ],
+    "continuous": false,
+    "equipment": true
+  },
+  "DS-002": {
+    "descriptionTr": "Normal Çağrıldığında 150 Can ödeyebilirsin. Ödersen destenden bir Kül Divanı Büyüsü bulup eline al.",
+    "tags": [
+      "Ashen Court"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-003": {
+    "descriptionTr": "Tur başına bir kez 120 Can öde: Rakibine 120 hasar ver.",
+    "tags": [
+      "Ashen Court"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-005": {
+    "descriptionTr": "Başka bir Gelgit Korosu yaratığı kontrol ederken Normal Çağrılırsa bir kart çek.",
+    "tags": [
+      "Tidebound Choir"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-006": {
+    "descriptionTr": "Bu tur saldırı yapmadıysa tur başına bir kez 75 AP öde: Rakibin bir yaratığını eline döndür.",
+    "tags": [
+      "Tidebound Choir"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-012": {
+    "descriptionTr": "Tur başına bir kez Savunma Pozisyonunda bir Kök Jetonu çağır. Jeton çağırma sınırına sayılmaz.",
+    "tags": [
+      "Verdant Pact"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-016": {
+    "descriptionTr": "Özel Çağrıldığında mezarlığından bir Kemiklik Muhafız yaratığını efektleri iptal edilmiş halde Özel Çağır.",
+    "tags": [
+      "Ossuary Wardens"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-024": {
+    "descriptionTr": "2 kart çek, ardından elinden bir kartı mezarlığa at. Çözümden sonra bu kart mezarlığa gönderilir.",
+    "tags": [
+      "Tidebound Choir"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-026": {
+    "descriptionTr": "Savunma Pozisyonunda 2 Kök Jetonu Özel Çağır. Bu çağrılar tur başına çağırma sınırına sayılmaz.",
+    "tags": [
+      "Verdant Pact"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-028": {
+    "descriptionTr": "Mezarlığından bir yaratığı Savunma Pozisyonunda Özel Çağır. ATK ve DEF değerleri yarıya iner, efektleri iptal edilir; sahadan ayrıldığında sürgün edilir.",
+    "tags": [
+      "Ossuary Wardens"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-029": {
+    "descriptionTr": "Her turun sonunda mezarlığından bir Kemiklik Muhafız yaratığını Özel Çağırabilirsin. Bu yaratık sonraki turun sonunda sürgün edilir.",
+    "tags": [
+      "Ossuary Wardens"
+    ],
+    "continuous": true,
+    "equipment": false
+  },
+  "DS-033": {
+    "descriptionTr": "Saldırıyı iptal et. Ardından rakibe 120 hasar ver. Çözümden sonra bu kart mezarlığa gönderilir.",
+    "tags": [
+      "Ashen Court"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-035": {
+    "descriptionTr": "Saldırıyı iptal et ve saldıran yaratığı sahibinin eline döndür. Bu kart tur başına yalnızca bir kez etkinleştirilebilir.",
+    "tags": [
+      "Tidebound Choir"
+    ],
+    "continuous": true,
+    "equipment": false
+  },
+  "DS-036": {
+    "descriptionTr": "Etkinleştirilen kartın etkisini iptal et ve o kartı yok et.",
+    "tags": [
+      "Tidebound Choir"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-037": {
+    "descriptionTr": "Kontrolündeki tüm Yeşil Antlaşma yaratıkları bu turun sonuna kadar ATK değerleri kadar DEF kazanır.",
+    "tags": [
+      "Verdant Pact"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "DS-039": {
+    "descriptionTr": "Açık kaldığı her tur, rakip zar attıktan sonra 75 AP kaybeder. Bakım aşamasında 50 AP ödemezsen bu kart yok edilir.",
+    "tags": [
+      "Cindervault"
+    ],
+    "continuous": true,
+    "equipment": false
+  },
+  "DS-042": {
+    "descriptionTr": "Kuşanmış yaratık +300 ATK kazanır. Savaşta bir yaratığı yok ettiğinde rakibe 120 hasar verir. Kuşanmış yaratık sahadan ayrılırsa bu kartı yok et.",
+    "tags": [
+      "Ashen Court"
+    ],
+    "continuous": false,
+    "equipment": true
+  },
+  "DS-046": {
+    "descriptionTr": "Kuşanmış yaratık +180 DEF kazanır. Saldırıya uğradığında hasar hesabından sonra saldıran yaratığın kontrolündeki oyuncuya 120 hasar ver. Kuşanmış yaratık sahadan ayrılırsa bu kartı yok et.",
+    "tags": [
+      "Verdant Pact"
+    ],
+    "continuous": false,
+    "equipment": true
+  },
+  "DS-050": {
+    "descriptionTr": "Kuşanmış yaratık +150 ATK kazanır. Savaşta bir yaratığı yok ettiğinde 100 AP kazan. Kuşanmış yaratık sahadan ayrılırsa bu kartı yok et.",
+    "tags": [
+      "Cindervault"
+    ],
+    "continuous": false,
+    "equipment": true
+  },
+  "GEM-008": {
+    "descriptionTr": "Etkinleştirme zamanı: Ana Aşama 1 veya 2 (tur başına bir kez). Hedef: Elindeki veya destendeki 1 \"Pyreborn\" kartı. Etki: 100 AP öde, seçilen \"Pyreborn\" kartını mezarlığa gönder (desteden seçtiysen desteni karıştır) ve rakibine 150 Can hasar ver; eğer gönderilen kart bir yaratık ise +75 AP kazan (maksimum 1500 AP sınırını aşamaz). Süre: Anlık. Kullanım sonrası: mezarlığa gider.",
+    "tags": [
+      "Pyreborn"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-011": {
+    "descriptionTr": "Etkinleştirme zamanı: Ana Aşama 1 veya 2 sırasında 225 AP ödenir; 1 Büyü Tuzak Yadigâr Zone işgal eder. Etki: Tur başına bir kez, Ana Aşama 1 sırasında mezarlığında en az 2 \"Pyreborn\" kartı varsa 150 AP ödeyerek mezarlığındaki 1 \"Pyreborn\" yaratığı eline alabilirsin (el sınırı 7 karttır). Bu açık Yadigâr rakibin bir kart efektiyle yok edilirse rakibine 300 Can hasar ver. Kullanım sonrası: Yok edildiğinde mezarlığa gider.",
+    "tags": [
+      "Pyreborn"
+    ],
+    "continuous": true,
+    "equipment": false
+  },
+  "GEM-017": {
+    "descriptionTr": "Etkinleştirme zamanı: Ana Aşama 1 veya 2. Hedef: Sahandaki açık tüm \"Aegis Citadel\" yaratıklar. Etki: 125 AP öde; sahandaki açık tüm \"Aegis Citadel\" yaratıklar rakibinin bir sonraki Tur Sonu'ine kadar +400 DEF kazanır. Eğer şu anda Savunma Pozisyonu konumunda en az 2 yaratık kontrol ediyorsan 1 kart çek (el sınırı 7 karttır). Süre: Rakibin Tur Sonu'ine kadar. Kullanım sonrası: mezarlığa gider.",
+    "tags": [
+      "Aegis Citadel"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-018": {
+    "descriptionTr": "Etkinleştirme zamanı: Ana Aşama 1 veya 2 sırasında 200 AP ödenir; 1 Büyü Tuzak Yadigâr Zone işgal eder. Bakım Maliyeti (Bakım Aşaması): Her tur 75 AP öde veya bu kartı yok et (mezarlığa gönder). Hedef: Sahandaki açık \"Aegis Citadel\" yaratıklar ve saldıran rakip. Etki: Rakibinin Saldırı Pozisyonu konumundaki bir yaratığı senin Savunma Pozisyonu konumundaki \"Aegis Citadel\" yaratığına saldırdığında savunan yaratığın DEF değeri saldıranın ATK değerinden yüksekse, normal savaş farkı hasarına ek olarak rakibine 200 Can ek hasar ver (tur başına en fazla iki kez tetiklenir). Süre: Sahada kaldığı ve bakım maliyeti ödendiği sürece sürekli. Kullanım sonrası: Yok edildiğinde mezarlığa gider.",
+    "tags": [
+      "Aegis Citadel",
+      "Sacred Order"
+    ],
+    "continuous": true,
+    "equipment": false
+  },
+  "GEM-023": {
+    "descriptionTr": "mezarlığındaki her 2 \"Ashen Crypt\" kartı için bu kart +100 ATK kazanır (en fazla +500 ATK, yani 1600 ATK). Tur başına bir kez, Ana Aşama 1 sırasında 100 AP ödeyerek aktive edilebilir: Destenden 1 \"Ashen Crypt\" kartını seçip mezarlığa gönder, ardından desteni karıştır.",
+    "tags": [
+      "Ashen Crypt",
+      "Undead"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-024": {
+    "descriptionTr": "Tur başına bir kez, Ana Aşama 1 sırasında 150 AP ödeyip mezarlığındaki 1 \"Ashen Crypt\" yaratığını destenin en altına döndürerek aktive edilebilir: mezarlığından ATK değeri 900 veya daha düşük 1 \"Ashen Crypt\" Normal Çağır yaratığını Savunma Pozisyonu konumunda Özel Çağır yap (tur başına 2 çağırma sınırına dahildir).",
+    "tags": [
+      "Ashen Crypt",
+      "Spirits"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-029": {
+    "descriptionTr": "Etkinleştirme zamanı: Saldırı beyanında (kurulduğu tur aktive edilemez). Hedef: Saldıran rakip yaratık. Etki: 125 AP öde; saldıran yaratığın ATK değeri Tur Sonu'e kadar 500 azalır. Ayrıca aktive ettiğin anda mezarlığında en az 4 \"Ashen Crypt\" kartı varsa, bu savaş çözüldükten sonra rakibinin Savaş Aşaması aşaması hemen sona erer. Süre: Tur Sonu'e kadar. Kullanım sonrası: mezarlığa gider.",
+    "tags": [
+      "Ashen Crypt",
+      "Shadow"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-034": {
+    "descriptionTr": "Tur başına bir kez, Ana Aşama 1 veya 2 sırasında 100 AP ödeyerek aktive edilebilir: 1 kart çek, ardından elinden seçtiğin 1 kartı destenin en altına koy.",
+    "tags": [
+      "Chronoweave",
+      "Celestial"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-035": {
+    "descriptionTr": "Tur başına bir kez, Ana Aşama 1 sırasında 150 AP ödeyerek aktive edilebilir: Destenin en üstündeki 3 karta bak, 1 tanesini eline al (el sınırı 7 karttır), kalanları istediğin sırayla destenin üstüne veya altına yerleştir. Ayrıca düello başına bir kez, rakibin bir Tuzak kartını aktive ettiğinde 200 AP ödeyerek o Tuzağın aktivasyonunu engelleyip mezarlığa gönderebilirsin.",
+    "tags": [
+      "Chronoweave",
+      "Celestial",
+      "ritual"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-036": {
+    "descriptionTr": "Etkinleştirme zamanı: Ana Aşama 1. Hedef: (A) seçeneğinde elindeki ve veya sahandaki feda edilecek yaratıklar ile elindeki \"Aurelia, Oracle of the Astrolabe\" (⁠GEM-035⁠); (B) seçeneğinde destenin en üstündeki 4 kart. Etki: 100 AP öde ve iki seçenekten birini uygula: (A) Elinden ve veya sahandan toplam Summon AP maliyeti en az 350 AP olan yaratıkları feda et ve 525 AP ödeyerek elindeki \"Aurelia, Oracle of the Astrolabe\" kartını Ritual Summon yap; VEYA (B) Elinde Aurelia yoksa destenin en üstündeki 4 kartı aç, içlerinden 1 \"Chronoweave\" Ritual yaratığı veya 1 \"Chronoweave\" Büyü kartını eline al (el sınırı 7) ve kalanları destenin en altına koy. Süre: Anlık. Kullanım sonrası: mezarlığa gider.",
+    "tags": [
+      "Chronoweave",
+      "Celestial"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-039": {
+    "descriptionTr": "Etkinleştirme zamanı: Tepki penceresinde (kurulduğu tur aktive edilemez). Hedef: Tetikleyen rakip saldırısı veya Büyü Tuzak kartını ile rakibin bir sonraki AP Phase aşaması. Etki: 200 AP öde; o saldırıyı veya Büyü Tuzak efektini engelle (Büyü Tuzak ise mezarlığa gönder). Ek olarak, rakibinin bir sonraki AP Phase aşamasında atacağı dört zarın toplamı 200 AP azalır (sonuç en az 0 olur). Süre: Bir sonraki rakip AP Phase'ine kadar. Kullanım sonrası: mezarlığa gider.",
+    "tags": [
+      "Chronoweave"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-044": {
+    "descriptionTr": "Tur başına bir kez, Ana Aşama 1 sırasında 100 AP ödeyerek aktive edilebilir: Rakibinin sahasındaki 1 açık Sürekli Büyü veya Sürekli Yadigâr kartını hedefle; o kartın tüm efektlerini bir sonraki Kart çek Phase'ine kadar etkisizleştir (iptal et).",
+    "tags": [
+      "Veilthorn",
+      "Spirits"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-046": {
+    "descriptionTr": "Etkinleştirme zamanı: Çağırma çözüldükten hemen sonra (kurulduğu tur aktive edilemez). Hedef: Yeni çağrılan rakip yaratık. Etki: 100 AP öde; hedef yaratığı Savunma Pozisyonu konumuna çevir (bu tur tekrar pozisyon değiştiremez) ve rakibine 150 Can hasar ver. Süre: Pozisyon değişimi kalıcıdır, kilitleme Tur Sonu'e kadardır. Kullanım sonrası: mezarlığa gider.",
+    "tags": [
+      "Veilthorn",
+      "Nature"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "GEM-048": {
+    "descriptionTr": "Etkinleştirme zamanı: Normal şartlarda kurulduğu tur aktive edilemez; ancak açık kural istisnası olarak +5 ek AP ödeyerek (toplam 350 AP) VEYA elinden 1 \"Veilthorn\" kartı atarak (225 AP + 1 atım) kurulduğu tur içinde de elinden sahadan aktive edilebilir. Hedef: Rakibin aktive ettiği Normal Büyü veya Normal Yadigâr. Etki: 225 AP öde; hedef kartın aktivasyonunu engelle, onu mezarlığa gönder ve rakibine 300 Can hasar ver. Süre: Anlık. Kullanım sonrası: mezarlığa gider.",
+    "tags": [
+      "Veilthorn",
+      "Shadow"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-001": {
+    "descriptionTr": "Bir Donanım Yadigârı kuşandığında +300 ATK kazanır. Yok edilirse bir kart çek.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-005": {
+    "descriptionTr": "Üzerinde Ayaz İşareti bulunan yaratıklar saldıramaz.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-009": {
+    "descriptionTr": "Her Tur Sonunda mezarlığından bir kartı eline al.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-010": {
+    "descriptionTr": "Adak olarak feda edildiğinde 250 AP kazan.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-014": {
+    "descriptionTr": "400 Can öde: 200 AP kazan.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-016": {
+    "descriptionTr": "Yok edildiğinde destenden bir Ejderha kartını mezarlığa gönder.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-018": {
+    "descriptionTr": "Mezarlığından bir Yaygın kart bulup eline al.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-020": {
+    "descriptionTr": "300 Can öde: Bu yaratığın doğrudan saldırısı engellenemez.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-026": {
+    "descriptionTr": "Kül Antlaşması Ritüelini uygula. Boşluk ve Eter temalı malzemeler kullanılırsa çağrılan yaratık yok edilemez.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-032": {
+    "descriptionTr": "1200 Can öde: 550 AP kazan ve bir kart çek. Bu tur Savaş Aşamasına giremezsin.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-034": {
+    "descriptionTr": "Bir Yadigâr veya Sürekli kartı yok et; ardından bir kart çek.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-038": {
+    "descriptionTr": "Bir Büyü veya Yadigâr efektini iptal et; rakip 200 AP kaybeder.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-046": {
+    "descriptionTr": "Rakibin mezarlığından bir kartı sürgün et; rakibe 100 hasar ver.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "MA-048": {
+    "descriptionTr": "Göksel Hüküm Ritüelini uygula. Canın 3000'in altındaysa ritüel 200 AP daha ucuza gelir.",
+    "tags": [],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-005": {
+    "descriptionTr": "Kendi sahandaki bir Ashborn yaratığını feda et. Rakibin sahasındaki bir yaratığı yok et. Yok edilen yaratığın ATK değeri feda edilen yaratığın ATK değerinden yüksekse, aradaki farkın yarısı kadar (aşağı yuvarla) rakip Can kaybeder.Kullanım sonrası mezarlığa gider.",
+    "tags": [
+      "AshbornRarity: CommonAP Cost: 150 APEffect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-007": {
+    "descriptionTr": "Kuşanan yaratığın ATK ve DEF değerleri +400 artar. Kuşanan yaratık yok edildiğinde, rakip oyuncu 500 Can kaybeder. Kuşanan yaratık sahadan ayrıldığında (yok edilme, ele dönüş, deste altına gömülme vb.) bu Yadigâr mezarlığa gider. Tur başına 1 kez: 100 AP öde, kuşanan yaratık bu tur +200 ek ATK kazanır.",
+    "tags": [
+      "Ashborn",
+      "RoyalRarity: EpicAP Cost: 500 AP (aktivasyon + kuşanma)Equip Target: Yalnızca bir Ashborn yaratığına takılabilir.Effect:"
+    ],
+    "continuous": false,
+    "equipment": true
+  },
+  "QW-010": {
+    "descriptionTr": "Çağırma Efekti: Çağrıldığında, rakibin elini gör ve elinden 1 kart seçip mezarlığa at. Hızlı Effect (rakibin turunda, 1 kez): 200 AP öde. Bu tur rakibin bir yaratığının efektini iptal et. Bu efekt yalnızca rakibin bir efekt aktive ettiğinde tetiklenebilir.",
+    "tags": [
+      "Voidweaver",
+      "ShadowRarity: EpicAP Cost: 750 AP (çağırma)ATK",
+      "DEF: 1600",
+      "1100Summon Method: Special SummonSummon Requirements: Kendi elinden 1 Voidweaver yaratığını at (discard) + 750 AP öde. Bu kart Special Summon olarak çağrılır; Normal Summon hakkını kullanmaz.Effect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-013": {
+    "descriptionTr": "Hızlı Yadigâr – Aktivasyon Penceresi: Rakip bir Büyü veya Tuzak kartını aktive ettiğinde, o efekt çözülmeye başlamadan önce aktive edilebilir. Rakibin aktive ettiği Büyü veya Tuzak'ın efektini iptal et ve o kartı mezarlığa gönder. Ardından kendi elinden 1 kartı mezarlığa at (zorunlu maliyet). Kullanım sonrası mezarlığa gider.",
+    "tags": [
+      "VoidweaverRarity: RareAP Cost: 350 AP (aktivasyon)Effect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-016": {
+    "descriptionTr": "Pasif: Bu yaratık sahada olduğu sürece, rakip yaratıklarının ATK değerleri -300 azalır (minimum 0). Çağırma Efekti: Çağrıldığında, rakibin sahasındaki tüm yaratıkları Savunma Pozisyonuna çevir. Hızlı Effect (tur başına 1 kez): 300 AP öde. Bu tur bu yaratık bir ek saldırı yapabilir.",
+    "tags": [
+      "Tidewrought",
+      "WaterRarity: LegendaryAP Cost: 1200 AP (çağırma)ATK",
+      "DEF: 2800",
+      "2400Summon Method: Tribute SummonSummon Requirements: Kendi sahandan 2 Tidewrought yaratığı feda et + 1200 AP öde.Effect:",
+      "tribute"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-017": {
+    "descriptionTr": "Rakibin sahasındaki bir yaratığı hedef al. O yaratığı Savunma Pozisyonuna çevir ve ATK değerini bir sonraki turunun sonuna kadar -400 azalt. Eğer yaratık zaten Savunma Pozisyonu'daysa, yalnızca -400 ATK efekti uygulanır.Kullanım sonrası mezarlığa gider.",
+    "tags": [
+      "TidewroughtRarity: CommonAP Cost: 150 APEffect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-019": {
+    "descriptionTr": "Sahada kaldığı sürece:Kendi Tidewrought yaratıklarının DEF değerleri +200 artar.Rakip, Savaş Aşamasında en fazla 2 yaratıkla saldırı yapabilir (normalde her yaratık bir kez saldırabilir; bu kart toplam saldırı sayısını 2 ile sınırlar).Kendi Ana Aşamada 100 AP ödeyerek bir Tidewrought yaratığının konumunu değiştirebilirsin (tur başına 1 kez).",
+    "tags": [
+      "TidewroughtRarity: RareAP Cost: 300 AP (aktivasyon)Upkeep: Tur başına 50 AP. Ödenmezse bu kart yok edilir.Effect:"
+    ],
+    "continuous": true,
+    "equipment": false
+  },
+  "QW-020": {
+    "descriptionTr": "Bu yaratık sahada olduğu sürece, kendi Ekipman Yadigâr kartlarının aktivasyon AP maliyeti 50 azalır (minimum 0'a düşmez). Bu yaratık yok edildiğinde, kendi sahandaki bir Ekipman Yadigâr'i mezarlığa göndermek yerine eline geri alabilirsin.",
+    "tags": [
+      "Iron Covenant",
+      "ConstructsRarity: CommonAP Cost: 200 AP (çağırma)ATK",
+      "DEF: 500",
+      "500Summon Method: Normal SummonSummon Requirements: Yok.Effect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-021": {
+    "descriptionTr": "Ana Aşama Effect (tur başına 1 kez): 150 AP öde. Kendi mezarlığındaki bir Ekipman Yadigâr kartını eline geri al. Pasif: Bu yaratık bir Ekipman Yadigâr kuşanmışsa, ATK ve DEF değerleri +200 artar.",
+    "tags": [
+      "Iron Covenant",
+      "ConstructsRarity: RareAP Cost: 450 AP (çağırma)ATK",
+      "DEF: 900",
+      "1000Summon Method: Normal SummonSummon Requirements: Yok.Effect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-023": {
+    "descriptionTr": "Kendi sahandaki bir yaratığı hedef al. O yaratığa kendi elinden bir Ekipman Yadigâr kuşan (normal kuşanma AP maliyetini öde). Ardından o yaratığın ATK değerini bu tur +300 artır.Kullanım sonrası mezarlığa gider.",
+    "tags": [
+      "Iron CovenantRarity: CommonAP Cost: 200 APEffect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-024": {
+    "descriptionTr": "Kuşanan yaratığın ATK ve DEF değerleri +300 artar. Kuşanan yaratık yok edildiğinde bu Yadigâr mezarlığa gider. Kuşanan yaratık sahadan başka bir şekilde ayrılırsa (ele dönüş, deste altına gömülme vb.) bu Yadigâr de mezarlığa gider.",
+    "tags": [
+      "Iron CovenantRarity: CommonAP Cost: 200 AP (kuşanma)Equip Target: Herhangi bir Monster'a takılabilir.Effect:"
+    ],
+    "continuous": false,
+    "equipment": true
+  },
+  "QW-027": {
+    "descriptionTr": "Çağırma Efekti: Çağrıldığında, kendi mezarlığından 1 Gravebound yaratığını Savunma Pozisyonu'da Özel Çağır et. Bu summon, tur başına 2 çağırma sınırına dahil edilmez. Pasif: Kendi mezarlığında her Gravebound kartı için bu yaratığın ATK değeri +100 artar (maksimum +500).",
+    "tags": [
+      "Gravebound",
+      "UndeadRarity: EpicAP Cost: 650 AP (çağırma)ATK",
+      "DEF: 1400",
+      "1000Summon Method: Special SummonSummon Requirements: Kendi Graveyard'ından 2 Gravebound yaratığı sürgün et (oyundan çıkar) + 650 AP öde.Effect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-028": {
+    "descriptionTr": "Pasif: Bu yaratık yok edildiğinde, mezarlığa gitmek yerine kendi sahana face-down Savunma Pozisyonu'da geri döner. Bu efekt yalnızca bir kez kullanılabilir; ikinci yok edilişte normal şekilde mezarlığa gider. Ana Aşama Effect (tur başına 1 kez): 100 AP öde. Kendi mezarlığındaki bir yaratık kartını hedef al ve onu sürgün et (oyundan çıkar). Bu yaratığın DEF değerini sürgün edilen kartın DEF değeri kadar artır (tur sonuna kadar).",
+    "tags": [
+      "Gravebound",
+      "UndeadRarity: RareAP Cost: 500 AP (çağırma)ATK",
+      "DEF: 1100",
+      "1300Summon Method: Tribute SummonSummon Requirements: Kendi sahandan 1 Gravebound yaratığı feda et + 500 AP öde.Effect:",
+      "tribute"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-029": {
+    "descriptionTr": "Kendi mezarlığından ATK değeri 800 veya altında olan bir yaratık'ı Özel Çağır et. Bu summon, tur başına 2 çağırma sınırına dahil edilmez. Çağrılan yaratık bu tur saldırı yapamaz.Kullanım sonrası mezarlığa gider.",
+    "tags": [
+      "GraveboundRarity: RareAP Cost: 350 APEffect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-035": {
+    "descriptionTr": "Rakibin sahasındaki ATK değeri en yüksek yaratığı hedef al. O yaratığı yok et. Rakip, yok edilen yaratığın ATK değerinin üçte biri kadar (aşağı yuvarla) Can kaybeder. Eğer kendi sahanızda bir Celestial Order yaratığı varsa, buBüyü'in AP maliyeti 100 azalır (200 AP olur).Kullanım sonrası mezarlığa gider.",
+    "tags": [
+      "Celestial OrderRarity: RareAP Cost: 300 APEffect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-043": {
+    "descriptionTr": "Saldırıyı iptal et. Hedef alınan yaratığı face-down Savunma Pozisyonuna çevir. Rakip bu tur o yaratığa tekrar saldırı yapamaz. Çözülme sonrası mezarlığa gider.",
+    "tags": [
+      "Nötr",
+      "ShadowRarity: CommonAP Cost: 150 AP (kurma maliyeti)Trigger: Kendi yaratığın bir rakip yaratığın saldırısına hedef olduğunda aktive edilebilir.Effect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-045": {
+    "descriptionTr": "Ana Aşama Effect (tur başına 1 kez): 150 AP öde. Kendi destenin en üst 3 kartına bak. Birini eline al, birini destenin en altına yerleştir, birini mezarlığa gönder. Pasif: Bu yaratık sahada olduğu sürece, kendi Normal Büyü kartlarının AP maliyeti 50 azalır (minimum 0'a düşmez).",
+    "tags": [
+      "Fae",
+      "NatureRarity: RareAP Cost: 300 AP (çağırma)ATK",
+      "DEF: 500",
+      "600Summon Method: Normal SummonSummon Requirements: Yok.Effect:"
+    ],
+    "continuous": false,
+    "equipment": false
+  },
+  "QW-046": {
+    "descriptionTr": "Sahada kaldığı sürece:Kendi Ana Aşamada 200 AP öde ve elinden 1 kartı sürgün et (oyundan çıkar). 1 kart çek. (Tur başına 1 kez.)Kendi Tur Sonu'inde, bu tur sürgün edilen kart sayısını say. 2 veya daha fazla kart sürgün edildiyse, 100 Can geri kazan.",
+    "tags": [
+      "AlchemyRarity: RareAP Cost: 300 AP (aktivasyon)Upkeep: Tur başına 50 AP. Ödenmezse bu kart yok edilir.Effect:"
+    ],
+    "continuous": true,
+    "equipment": false
+  }
+}

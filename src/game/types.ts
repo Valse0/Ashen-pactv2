@@ -1,8 +1,13 @@
 export type CardType = 'monster'|'spell'|'trap'|'relic';
 export type Position = 'attack'|'defense';
-export interface CardDefinition { id:string; type:CardType; cost:number; atk?:number; def?:number; nameKey:string; descriptionKey:string; art:string; faction:string; effect?: CardEffect; trigger?:'onEnemyAttack'; tags?:string[] }
+export interface CardDefinition { id:string; type:CardType; cost:number; atk?:number; def?:number; nameKey:string; descriptionKey:string; descriptionTr?:string; art:string; faction:string; effect?: CardEffect; trigger?:'onEnemyAttack'; continuous?:boolean; equipment?:boolean; tags?:string[]; abilities?:CardAbility[] }
 export interface SourceCardRecord { id:string; name:string; nameTr?:string; contributor:string; pool:'core'|'future'; type:string; ap:number|null; atk:number|null; def:number|null; source:string; }
-export type CardEffect = {kind:'damage'|'heal'|'buff'|'freeze'|'draw'|'revive'|'store'|'ritual'|'fusion'|'tribute'; amount?:number; target:'opponent'|'self'|'enemyMonster'|'friendlyMonster'; duration?:number};
-export interface CardInstance { instanceId:string; cardId:string; position?:Position; canAttack:boolean; frost:number; atkBonus?:number; }
+export type CardEffect = {kind:'damage'|'heal'|'buff'|'defBuff'|'freeze'|'draw'|'revive'|'store'|'ritual'|'fusion'|'tribute'; amount?:number; target:'opponent'|'self'|'enemyMonster'|'friendlyMonster'; duration?:number};
+export type AbilityTrigger='activate'|'handActivate'|'onSummon'|'onEnemySummon'|'onEnemyPositionChange'|'onFlip'|'onBattle'|'onBattleDestroy'|'onDestroyed'|'onEnemyAttack'|'onEnemyDirectAttack'|'turnStart'|'turnEnd';
+export type AbilityOperationKind='damage'|'heal'|'gainAp'|'loseAp'|'draw'|'discard'|'discardOpponent'|'destroy'|'bounce'|'buff'|'buffDef'|'setDefToAtk'|'debuff'|'freeze'|'changePosition'|'revive'|'returnToHand'|'returnToDeck'|'search'|'specialSummon'|'summonToken'|'banishOpponentGrave'|'negateAttack';
+export type AbilityTarget='self'|'opponent'|'friendlyMonster'|'enemyMonster'|'allFriendlyMonsters'|'allEnemyMonsters'|'attackingMonster'|'defendingMonster'|'friendlyGraveCard'|'friendlyGraveMonster'|'friendlyGraveSpell'|'friendlyGraveTrap'|'friendlyGraveRelic'|'topDeck'|'none';
+export interface AbilityOperation { kind:AbilityOperationKind; target:AbilityTarget; amount?:number; duration?:number; filterTag?:string; tokenCardId?:string; destination?:'hand'|'deckBottom'|'field'|'graveyard'|'banished'; }
+export interface CardAbility { trigger:AbilityTrigger; apCost?:number; hpCost?:number; oncePerTurn?:boolean; optional?:boolean; operations:AbilityOperation[]; }
+export interface CardInstance { instanceId:string; cardId:string; position?:Position; faceDown?:boolean; canAttack:boolean; frost:number; atkBonus?:number; defBonus?:number; abilityUses?:Record<number,number>; }
 export interface PlayerState { hp:number; ap:number; deck:string[]; hand:string[]; field:(CardInstance|null)[]; support:(CardInstance|null)[]; graveyard:string[]; banished:string[]; stored:string[]; }
 export interface GameState { players:[PlayerState,PlayerState]; activePlayer:0|1; turn:number; phase:'roll'|'main'|'ended'; dice:number[]; apBeforeRoll:number; apSpentThisTurn:number; rerollUsed:boolean; winner:0|1|null; firstPlayer:0|1; log:string[]; }
