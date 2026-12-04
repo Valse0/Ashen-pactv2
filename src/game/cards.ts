@@ -59,4 +59,6 @@ export const cards:CardDefinition[]=[
 {id:'root_token',type:'monster',cost:0,atk:90,def:120,nameKey:'core_token_name',descriptionKey:'core_token_desc',descriptionTr:'Jeton yaratığı.',art:'warden',faction:'Jeton',tags:['token','verdant']}
 ];
 export const CARD_BY_ID=Object.fromEntries(cards.map(c=>[c.id,c]));
-export const STARTER_DECK=['ashling','ashling','cinder_wolf','cinder_wolf','frost_warden','frost_warden','hollow_archer','hollow_archer','grave_bailiff','blood_cantor','reliquary_sentinel','dusk_chimera','ritual_phantom','ember_bolt','winter_bind','soul_harvest','red_mend','snare_of_rime','pact_of_embers','hollow_rite'];
+// The default duel deck contains every playable collection card once. createGame shuffles
+// a separate copy for each side before dealing the opening hand.
+export const STARTER_DECK=cards.filter(card=>!card.tags?.includes('token')).map(card=>card.id);

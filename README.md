@@ -18,7 +18,7 @@ npm test
 
 ## Oyun
 
-- İki taraf 3000 HP ve ayrı 20 kartlık destelerle başlar.
+- İki taraf 3000 HP, beş kartlık başlangıç eli ve koleksiyondaki tüm oynanabilir kartlardan oluşan ayrı destelerle başlar. Desteler düello başında birbirinden bağımsız karıştırılır.
 - Tur başında dört 0–250 zarı atılır; AP 1500 ile sınırlıdır ve turlar arasında korunur.
 - Düello başına bir toplu yeniden atış vardır. AP harcandığında yeniden atış kapanır; böylece daha önce kabul edilmiş zarlarla yapılan eylemler geri alınmaz.
 - 19 özgün kart, 5 canavar ve 3 ortak destek yuvası, bir AI rakip, deste oluşturucu ve koleksiyon ekranı bulunur.

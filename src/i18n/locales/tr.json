@@ -128,7 +128,7 @@
   "frost": "AYAZ",
   "aiThinking": "Rakip hamle yapıyor…",
   "turnStart": "Sıra sende",
-  "deckSize": "{count} / 20 kart",
+  "deckSize": "{count} kart",
   "remove": "−",
   "add": "+",
   "selected": "SEÇİLİ",
@@ -149,8 +149,8 @@
   "futureArchiveNote": "Kaynak havuzda Core Set dışında kalan 202 kart. Bunlar arşiv kaydıdır ve düelloda oynanamaz.",
   "sourceCardNote": "Bu, kaynak kart havuzundan içe aktarılan bir arşiv kaydıdır. Kartın özel etkisi mevcut oyun motorunda uygulanmadığı için oynanabilir kataloğa eklenmemiştir.",
   "duelReady": "DÜELLOYA HAZIR",
-  "deckNeeds20": "20 karta tamamla",
-  "deckFootnote": "Destede kart başına en fazla 3 kopya. Kartı dokunarak ayrıntılarını aç.",
+  "deckNeeds20": "En az bir kart ekle",
+  "deckFootnote": "Düello başında destendeki kartlar rastgele sıralanır. Her karttan en fazla 3 kopya ekleyebilirsin.",
   "targetEnemy": "Canavarını seçtin. Hedef olarak rakip canavara dokun.",
   "selectedMonster": "Önce kurban edilecek dolu yuvayı seç.",
   "chooseOpenSlot": "Şimdi boş canavar yuvasını seç.",
@@ -165,7 +165,7 @@
   "languageOnly": "Türkçe · tek dil",
   "settingsNote": "Ses ayarları saklanır. Dil altyapısı yeni çeviri dosyalarına hazırdır.",
   "firstTurn": "İLK TUR",
-  "deckReady": "20 / 20 kart",
+  "deckReady": "DÜELLOYA HAZIR",
   "drawn": "KART ÇEKİLDİ",
   "motto": "KÜL • KAN • YEMİN",
   "soloMode": "TEK OYUNCULU KART DÜELLOSU",
@@ -384,5 +384,6 @@
   "corePlayableNote": "Bu 65 kartı destene ekleyebilirsin. Türkçe adları ve efekt açıklamalarıyla kaynak AP ve canavar ATK/DEF değerleri korunmuştur.",
   "activateAbility": "Yeteneği kullan",
   "core_token_name": "Kök Jetonu",
-  "core_token_desc": "Savunma Pozisyonundaki jeton yaratığı."
+  "core_token_desc": "Savunma Pozisyonundaki jeton yaratığı.",
+  "deckNeedsCards": "Deste boş olamaz"
 }
